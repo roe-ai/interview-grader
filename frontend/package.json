@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "NEXT_PUBLIC_API_URL=http://127.0.0.1:8001 next dev -p 3001",
+    "dev": "NODE_OPTIONS=--no-experimental-webstorage NEXT_PUBLIC_API_URL=http://127.0.0.1:8001 next dev -p 3001",
     "build": "NEXT_PUBLIC_API_URL=http://127.0.0.1:8001 next build",
     "start": "NEXT_PUBLIC_API_URL=http://127.0.0.1:8001 next start"
   },
